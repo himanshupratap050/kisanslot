@@ -1,1 +1,5 @@
-
+- Supabase use nahi karenge; dev: local Postgres (Docker), demo: Neon
+- Roles: FARMER, OPERATOR, DISTRICT_ADMIN, STATE_ADMIN
+- Slot Duration = Base + (Qty × PerUnit) + Buffer
+- Gov integrations (AgriStack/PFMS/Aadhaar) mocked, "simulated" label
+- Web pehle, React Native baad mein
