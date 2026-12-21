@@ -1,0 +1,6 @@
+- [x] Feasibility
+- [x] Requirements
+- [ ] Design (Chat 01, 02)
+- [ ] Coding
+- [ ] Testing
+- [ ] Deployment
